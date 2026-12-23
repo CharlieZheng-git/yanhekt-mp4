@@ -1,0 +1,6 @@
+# 默认只跟踪源码和说明，避免误提交视频、链接或调试记录。
+*
+!/.gitignore
+!/README.md
+!/yanhekt.py
+!/test_yanhekt.py
